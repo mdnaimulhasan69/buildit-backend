@@ -28,6 +28,9 @@ app.get('/', (req, res) => {
 
 app.use('/api/auth', authRoutes);
 
+const projectRoutes = require("./routes/projectRoutes");
+app.use("/api/projects", projectRoutes);
+
 app.listen(PORT, () => {
   console.log(`Server running on port ${PORT}`);
 });
